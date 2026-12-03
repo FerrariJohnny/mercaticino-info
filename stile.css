@@ -78,6 +78,8 @@ li { margin-bottom: 6px; }
 
 a { color: var(--blu); }
 a:hover { color: var(--rosso); }
+/* l'indirizzo email è lungo: sul telefono va a capo invece di uscire dal riquadro */
+a[href^="mailto:"] { overflow-wrap: anywhere; }
 
 hr { border: 0; border-top: 1px solid var(--bordo); margin: 28px 0; }
 

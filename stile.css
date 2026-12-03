@@ -192,6 +192,7 @@ th { background: var(--piede); }
   padding: 22px 18px;
   margin-top: 8px;
 }
+.gruppo h2 { margin-top: 0; }
 .gruppo p { color: var(--grigio); }
 
 @media (max-width: 520px) {

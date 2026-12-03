@@ -1,4 +1,14 @@
 /* Mercaticino – stile comune delle pagine del sito (stessa grafica delle email) */
+
+/* Saira ExtraBold corsivo, ospitato sul sito (licenza SIL Open Font):
+   così le pagine non chiamano Google Fonts e non mandano l'IP dei visitatori a nessuno */
+@font-face {
+  font-family: "Saira";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("font/saira-800-italic.woff2") format("woff2");
+}
 :root {
   --rosso: #C8102E;
   --blu: #0B4EA2;

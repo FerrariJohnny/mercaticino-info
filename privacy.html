@@ -3,30 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="stile.css?v=4">
 <title>Mercaticino – Informativa sulla privacy</title>
+<meta name="theme-color" content="#0F1A2E">
+<link rel="icon" type="image/png" href="img/icona.png">
+<link rel="stylesheet" href="stile.css?v=5">
 </head>
 <body>
-<div class="pagina">
-<a class="testata" href="/">
-  <div class="marchio">MERCATICINO</div>
-  <div class="sotto">Il Mercatino del Canton Ticino</div>
-</a>
-<main>
-<h1>Informativa sulla privacy</h1>
-<p><i>Versione 2 · ultimo aggiornamento: 13 dicembre 2026</i></p>
+<header class="apertura bassa">
+  <canvas id="vortice" width="1500" height="1500" aria-hidden="true"></canvas>
+  <div class="largo">
+    <a href="/"><img class="logo" src="img/logo-bianco.png" width="900" height="765" alt="Il Mercatino del Canton Ticino"></a>
+    <h1>Informativa sulla privacy</h1>
+    <p class="versione">Versione 2 · ultimo aggiornamento: 13 dicembre 2026</p>
+  </div>
+</header>
 
+<main class="testo">
 <p>Mercaticino è l'app di compravendita locale del gruppo Facebook «Il MercatINO del Canton TicINO», per il Canton Ticino e il Grigioni italiano. Questa informativa spiega quali dati trattiamo, perché, con chi li condividiamo, per quanto tempo li teniamo e come puoi chiederne la cancellazione. Vale la Legge federale svizzera sulla protezione dei dati (nLPD).</p>
 
 <div class="riquadro">
 <p><b>In breve:</b> raccogliamo solo quello che serve per far funzionare il mercatino. I dati stanno su server in Svizzera. Non vendiamo i tuoi dati, non mostriamo pubblicità e non ti tracciamo. Email e numero di telefono non sono mai visibili agli altri utenti. Puoi eliminare l'account in ogni momento dall'app.</p>
 </div>
 
-<h2>1. Chi è responsabile</h2>
+<details class="indice"><summary>Indice</summary>
+<ul>
+<li><a href="#p1">1. Chi è responsabile</a></li>
+<li><a href="#p2">2. Quali dati trattiamo</a></li>
+<li><a href="#p3">3. Perché li usiamo</a></li>
+<li><a href="#p4">4. Controlli automatici</a></li>
+<li><a href="#p5">5. Cosa vedono gli altri utenti e lo staff</a></li>
+<li><a href="#p6">6. Dove sono conservati i dati e chi ci aiuta</a></li>
+<li><a href="#p7">7. Pubblicare nel gruppo Facebook</a></li>
+<li><a href="#p8">8. Cookie e tracciamento</a></li>
+<li><a href="#p9">9. Per quanto tempo</a></li>
+<li><a href="#p10">10. Eliminare l'account</a></li>
+<li><a href="#p11">11. I tuoi diritti</a></li>
+<li><a href="#p12">12. Sicurezza</a></li>
+<li><a href="#p13">13. Età minima</a></li>
+<li><a href="#beta">14. Programma beta tester</a></li>
+<li><a href="#p15">15. Modifiche</a></li>
+</ul></details>
+
+<h2 id="p1">1. Chi è responsabile</h2>
 <p>Responsabile del trattamento, per il team di amministrazione del gruppo «Il MercatINO del Canton TicINO»:<br><b>Johnny Ferrari</b><br>CP 269<br>6598 Tenero (Svizzera)<br>
 Contatto per tutte le domande sulla privacy: <a href="mailto:ilmercatinodelcantonticino@gmail.com">ilmercatinodelcantonticino@gmail.com</a></p>
 
-<h2>2. Quali dati trattiamo</h2>
+<h2 id="p2">2. Quali dati trattiamo</h2>
 <ul>
 <li><b>Account:</b> nome e cognome, eventuale pseudonimo (Premium), indirizzo email, regione scelta (es. Luganese), conferma di avere almeno 18 anni, data di iscrizione, data e versione delle condizioni d'uso che hai accettato. Se accedi con Google riceviamo da Google solo nome, email e immagine del profilo.</li>
 <li><b>Annunci:</b> titolo, descrizione, prezzo, luogo, categoria, fotografie e stato dell'annuncio (attivo, riservato, venduto, in pausa…). Per ogni annuncio contiamo le visite e i salvataggi come semplice numero: non registriamo chi l'ha visitato.</li>
@@ -42,7 +64,7 @@ Contatto per tutte le domande sulla privacy: <a href="mailto:ilmercatinodelcanto
 </ul>
 <p><b>Dati che restano solo sul tuo telefono:</b> la bozza dell'annuncio (con le foto scelte) e l'opzione «Home con le mie categorie». Non arrivano ai nostri server; la bozza si cancella quando pubblichi l'annuncio o esci dall'account.</p>
 
-<h2>3. Perché li usiamo</h2>
+<h2 id="p3">3. Perché li usiamo</h2>
 <ul>
 <li>Per farti accedere, pubblicare annunci, cercare e comunicare con gli altri utenti.</li>
 <li>Per far rispettare le regole del mercatino (limiti di annunci, solo Ticino e Grigioni italiano, approvazione dei primi annunci, oggetti vietati).</li>
@@ -52,21 +74,21 @@ Contatto per tutte le domande sulla privacy: <a href="mailto:ilmercatinodelcanto
 </ul>
 <p>Non vendiamo i tuoi dati, non li usiamo per pubblicità e non creiamo profili a scopo commerciale.</p>
 
-<h2>4. Controlli automatici</h2>
+<h2 id="p4">4. Controlli automatici</h2>
 <ul>
 <li><b>Avviso anti-truffa:</b> l'app controlla in automatico il testo dei messaggi per riconoscere link esterni o richieste di pagamento anticipato. Se ne trova, mostra un avviso di prudenza nella chat. Il messaggio non viene bloccato e nessuno lo legge per questo.</li>
 <li><b>Offerta minima (Premium):</b> se un venditore ha impostato un'offerta minima, le offerte più basse vengono rifiutate in automatico con un messaggio gentile. La soglia la decide il venditore e non è visibile agli altri.</li>
 <li><b>Approvazione degli annunci:</b> i primi annunci di ogni nuovo utente vengono controllati da una persona della moderazione, non da un sistema automatico.</li>
 </ul>
 
-<h2>5. Cosa vedono gli altri utenti e lo staff</h2>
+<h2 id="p5">5. Cosa vedono gli altri utenti e lo staff</h2>
 <p><b>Gli altri utenti</b> vedono: il nome con l'iniziale del cognome (es. «Giovanni L.») oppure lo pseudonimo scelto, la regione, il mese di iscrizione, la targhetta («Membro del Mercatino» o «Utente verificato»), valutazioni, feedback con il nome di chi li ha scritti e i tuoi annunci pubblicati. Il cognome per intero, l'email e il numero di telefono non sono mai visibili agli altri utenti: nome e cognome completi li vede solo lo staff del Mercatino.</p>
 <p><b>I messaggi</b> li leggono solo le due persone della conversazione. La moderazione può aprire una chat <b>solo quando un messaggio di quella chat è stato segnalato</b> e la segnalazione è ancora aperta, per verificarla.</p>
 <p><b>Lo staff</b> (moderatori e amministratore) vede inoltre gli annunci da approvare, le segnalazioni, l'ultimo accesso e il piano degli utenti. Il numero di telefono verificato lo vede solo l'amministratore.</p>
 
-<h2>6. Dove sono conservati i dati e chi ci aiuta</h2>
+<h2 id="p6">6. Dove sono conservati i dati e chi ci aiuta</h2>
 <p>Usiamo alcuni fornitori che trattano i dati solo per conto nostro e per lo scopo indicato:</p>
-<table>
+<div class="tabella"><table>
 <tr><th>Fornitore</th><th>Per cosa</th><th>Dove</th></tr>
 <tr><td>Supabase</td><td>database, accesso e foto degli annunci</td><td>Svizzera (Zurigo)</td></tr>
 <tr><td>Resend</td><td>invio delle email dell'app (indirizzo email e testo dell'email)</td><td>Irlanda (UE)</td></tr>
@@ -75,16 +97,16 @@ Contatto per tutte le domande sulla privacy: <a href="mailto:ilmercatinodelcanto
 <tr><td>Google Play</td><td>vendita e gestione dell'abbonamento Premium</td><td>Irlanda (UE) e USA</td></tr>
 <tr><td>Twilio</td><td>invio dell'SMS di verifica, solo se verifichi il numero</td><td>USA</td></tr>
 <tr><td>GitHub Pages</td><td>pubblicazione di questo sito (mercaticino.ch)</td><td>USA</td></tr>
-</table>
+</table></div>
 <p>L'Unione europea offre una protezione dei dati riconosciuta come adeguata dalla Svizzera. Per gli USA i dati vengono trasmessi solo con le garanzie previste dalla legge, ad esempio lo Swiss-U.S. Data Privacy Framework o clausole contrattuali standard.</p>
 
-<h2>7. Pubblicare nel gruppo Facebook</h2>
+<h2 id="p7">7. Pubblicare nel gruppo Facebook</h2>
 <p>Con «Pubblica nel Mercatino» l'app copia il testo del tuo annuncio, salva le foto nella galleria del telefono e apre il gruppo nell'app Facebook. <b>La pubblicazione la fai tu</b>, con il tuo account Facebook: per quel post vale l'informativa sulla privacy di Meta. Mercaticino non riceve dati da Facebook.</p>
 
-<h2>8. Cookie e tracciamento</h2>
+<h2 id="p8">8. Cookie e tracciamento</h2>
 <p>L'app non contiene pubblicità, strumenti di analisi o tracciamento. Questo sito non usa cookie e non carica contenuti da altri servizi (anche il carattere tipografico è ospitato qui). Solo se invii il modulo del beta test (punto 14), l'indirizzo email viene trasmesso al nostro database presso Supabase. Come ogni sito web, il fornitore che lo pubblica (GitHub) registra per sicurezza dati tecnici delle visite, come l'indirizzo IP.</p>
 
-<h2>9. Per quanto tempo</h2>
+<h2 id="p9">9. Per quanto tempo</h2>
 <ul>
 <li>Gli annunci durano al massimo 1 mese (2 mesi con Premium). Le foto vengono cancellate al più tardi 1 mese e 1 giorno dopo la fine dell'annuncio.</li>
 <li>I dati dell'account restano finché l'account è attivo.</li>
@@ -93,35 +115,34 @@ Contatto per tutte le domande sulla privacy: <a href="mailto:ilmercatinodelcanto
 <li>Le copie di sicurezza del database vengono sovrascritte automaticamente entro al massimo 7 giorni.</li>
 </ul>
 
-<h2>10. Eliminare l'account</h2>
+<h2 id="p10">10. Eliminare l'account</h2>
 <p><b>Dall'app:</b> Profilo › ⚙ Impostazioni › Elimina il mio account. La cancellazione è immediata.<br>
 <b>Senza l'app:</b> scrivi a <a href="mailto:ilmercatinodelcantonticino@gmail.com">ilmercatinodelcantonticino@gmail.com</a> con oggetto «Cancellazione account Mercaticino», indicando il nome e l'email con cui sei iscritto. I dati saranno cancellati entro 30 giorni. Tutti i dettagli sono nella pagina <a href="elimina-account.html">Eliminare l'account</a>.</p>
 <p>Con l'eliminazione cancelliamo il profilo, gli annunci con le foto, le conversazioni con i loro messaggi (spariscono anche per l'altra persona), le offerte, le prenotazioni, i preferiti, gli avvisi, i dati degli acquisti e il numero di telefono. Restano soltanto, <b>senza il tuo nome</b>: i feedback che hai lasciato ad altri («Utente eliminato»), le segnalazioni che hai fatto e il registro della moderazione, per proteggere la comunità. La ricevuta di un acquisto Premium resta su Google Play.</p>
 
-<h2>11. I tuoi diritti</h2>
+<h2 id="p11">11. I tuoi diritti</h2>
 <p>Puoi chiedere in ogni momento di sapere quali dati trattiamo su di te, di correggerli, di riceverne una copia o di cancellarli, scrivendo al contatto del punto 1. Rispondiamo entro 30 giorni. Puoi anche rivolgerti all'<a href="https://www.edoeb.admin.ch/it">Incaricato federale della protezione dei dati e della trasparenza (IFPDT)</a>.</p>
 
-<h2>12. Sicurezza</h2>
+<h2 id="p12">12. Sicurezza</h2>
 <p>Tutte le connessioni sono cifrate. Nel database ogni utente può leggere e modificare solo i dati che gli spettano, e le chiavi segrete restano sui server e mai nell'app. Se dovesse verificarsi una violazione dei dati con rischi per te, avviseremo l'IFPDT e, quando necessario, le persone coinvolte.</p>
 
-<h2>13. Età minima</h2>
+<h2 id="p13">13. Età minima</h2>
 <p>Mercaticino è riservato a chi ha almeno 18 anni. Non raccogliamo consapevolmente dati di minorenni: se ne veniamo a conoscenza, eliminiamo l'account.</p>
 
 <h2 id="beta">14. Programma beta tester</h2>
 <p>Se ti iscrivi al beta test su <a href="beta.html">mercaticino.ch/beta.html</a> raccogliamo il tuo indirizzo email Google e la data della richiesta. Li usiamo solo per invitarti al test e per comunicazioni sul test. Sono conservati da Supabase in Svizzera e non sono visibili agli altri utenti. Per farti scaricare l'app di prova inseriamo l'indirizzo nell'elenco dei tester di Google Play. Lo cancelliamo al più tardi 60 giorni dopo la fine del beta test, o prima se ce lo chiedi scrivendo al contatto del punto 1.</p>
 
-<h2>15. Modifiche</h2>
+<h2 id="p15">15. Modifiche</h2>
 <p>Possiamo aggiornare questa informativa, ad esempio quando aggiungiamo nuove funzioni. La data in alto indica l'ultima versione. Delle modifiche importanti ti avvisiamo nell'app.</p>
 </main>
-<footer class="piede">
-  Mercaticino · Compra e vendi in Ticino e nel Grigioni italiano<br>
-  Contatto: <a href="mailto:ilmercatinodelcantonticino@gmail.com">ilmercatinodelcantonticino@gmail.com</a>
-  <nav>
-    <a href="condizioni.html">Condizioni d'uso</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="elimina-account.html">Eliminare l'account</a>
-  </nav>
+
+<footer>
+  <div class="largo">
+    Mercaticino · Compra e vendi in Ticino e nel Grigioni italiano<br>
+    <a href="mailto:ilmercatinodelcantonticino@gmail.com">ilmercatinodelcantonticino@gmail.com</a>
+    <nav><a href="/">Il sito</a><a href="beta.html">Beta test</a><a href="https://www.facebook.com/groups/ilmercatinodelcantonticino" rel="noopener">Il gruppo Facebook</a><a href="condizioni.html">Condizioni d'uso</a><a href="privacy.html">Privacy</a><a href="elimina-account.html">Eliminare l'account</a></nav>
+  </div>
 </footer>
-</div>
+<script src="vortice.js"></script>
 </body>
 </html>

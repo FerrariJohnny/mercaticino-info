@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ch.mercaticino.app",
+      "sha256_cert_fingerprints": [
+        "D6:07:35:26:A9:78:59:86:40:FC:E2:7B:05:E4:57:56:B2:D2:BE:16:92:50:09:D1:1E:F3:07:85:1B:3D:B3:F0",
+        "36:45:FF:CE:3C:15:40:A3:5B:93:43:88:5F:62:C8:AA:A4:B1:F1:7B:2A:18:CE:7F:4E:9C:3F:5F:63:12:8C:19",
+        "D1:B0:61:C1:1B:73:75:0B:9C:2A:69:81:2C:7C:32:3D:78:40:78:93:9E:3F:7D:7C:9F:47:81:D2:44:FA:CB:A7",
+        "72:57:1B:D8:CF:E8:5C:15:5E:F3:D5:83:81:31:94:52:DA:97:70:9F:8E:98:87:21:FD:67:89:4A:33:ED:6A:FC"
+      ]
+    }
+  }
+]

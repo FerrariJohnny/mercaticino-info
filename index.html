@@ -4,26 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mercaticino – Compra e vendi in Ticino</title>
-<meta name="theme-color" content="#0F1A2E">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E7EAEE">
+<script src="tema.js?v=1"></script>
 <link rel="icon" type="image/png" href="img/icona.png">
-<link rel="stylesheet" href="stile.css?v=5">
+<link rel="stylesheet" href="stile.css?v=6">
 <meta name="description" content="Mercaticino è l'app del gruppo «Il MercatINO del Canton TicINO»: compra e vendi in Ticino e nel Grigioni italiano, con chat, offerte e venditori verificati.">
 <link rel="canonical" href="https://mercaticino.ch/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_CH">
 <meta property="og:title" content="Mercaticino – Compra e vendi in Ticino">
 <meta property="og:description" content="La nuova app del gruppo «Il MercatINO del Canton TicINO». Ottieni l'accesso in anteprima.">
-<meta property="og:image" content="https://mercaticino.ch/img/beta/accesso-anteprima.jpg">
+<meta property="og:image" content="https://mercaticino.ch/img/beta/accesso-anteprima.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://mercaticino.ch/">
 </head>
 <body>
 <header class="apertura">
-  <canvas id="vortice" width="1500" height="1500" aria-hidden="true"></canvas>
+  <div class="testa largo"><a href="/"><img class="logo ld" src="img/logo-rosso.png" width="900" height="765" alt="Il Mercatino del Canton Ticino"><img class="logo ln" src="img/logo-bianco.png" width="900" height="765" alt="Il Mercatino del Canton Ticino"></a></div>
   <div class="largo">
     <div>
-      <a href="/"><img class="logo" src="img/logo-bianco.png" width="900" height="765" alt="Il Mercatino del Canton Ticino"></a>
       <h1>Compra e vendi in Ticino</h1>
       <p class="sotto"><strong>Mercaticino</strong> è l'app del gruppo «Il MercatINO del Canton TicINO»: dal 2011 la comunità di compravendita del Ticino e del Grigioni italiano, ora anche in un'app.</p>
       <div class="azioni">
@@ -32,15 +33,16 @@
       </div>
     </div>
     <div class="scena" role="img" aria-label="La Home dell'app Mercaticino, con il tema chiaro e con quello scuro">
-      <div class="telefono uno"><img src="img/beta/home-scuro.webp?v=2" width="600" height="1298" alt=""></div>
-      <div class="telefono due"><img src="img/beta/home-chiaro.webp" width="600" height="1298" alt=""></div>
+      <div class="telefono uno"><img src="img/skin/home-notte.webp" width="600" height="1298" alt=""></div>
+      <div class="telefono due"><img src="img/skin/home-giorno.webp" width="600" height="1298" alt=""></div>
     </div>
   </div>
 </header>
 
 <main>
 <div class="premio">
-  <div class="largo">
+  <div class="largo w">
+    <span class="tondo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C9 7 7 6 7 4.500S9.500 2.500 12 7c2.500-4.500 5-4 5-2.500S15 7 12 7Z"/></svg></span>
     <h2>Accesso in anteprima</h2>
     <p><strong>Cercasi beta tester:</strong> usa l'app Android prima di tutti e aiutaci a migliorarla. Ti regaliamo 1 mese di Premium.</p>
     <a class="bottone" href="beta.html">Ottieni l'accesso</a>
@@ -53,17 +55,17 @@
     <p>Scorri le schermate e guarda come funziona.</p>
   </div>
   <ul class="striscia" tabindex="0" aria-label="Le schermate dell'app">
-    <li><div class="telefono"><img loading="lazy" src="img/beta/cerca.webp?v=2" width="600" height="1298" alt="Ricerca di biciclette con la scelta della zona"></div><h3>Cerca vicino a te</h3><p>Cerca quello che ti serve e scegli la zona, dal Mendrisiotto alla Valposchiavo.</p></li>
-    <li><div class="telefono"><img loading="lazy" src="img/beta/vendi.webp?v=2" width="600" height="1298" alt="Creazione di un annuncio con le 4 regole del Mercatino"></div><h3>Pubblica in pochi passi</h3><p>Foto, luogo, prezzo e descrizione: l'app ti guida e controlla che non manchi niente.</p></li>
-    <li><div class="telefono"><img loading="lazy" src="img/beta/chat.webp?v=2" width="600" height="1298" alt="Chat con un'offerta e una controproposta"></div><h3>Tratta in chat</h3><p>Scrivi al venditore, fai un'offerta o una controproposta, senza dare il tuo numero.</p></li>
-    <li><div class="telefono"><img loading="lazy" src="img/beta/coda.webp?v=2" width="600" height="1298" alt="Oggetto riservato con due persone in coda"></div><h3>Riservato? In coda</h3><p>Se l'oggetto è riservato, entri in coda: se il primo non lo ritira, può toccare a te.</p></li>
-    <li><div class="telefono"><img loading="lazy" src="img/beta/preferiti.webp" width="600" height="1298" alt="Categorie preferite con gli avvisi e annunci salvati"></div><h3>Fatti avvisare</h3><p>Scegli cosa ti interessa e ricevi un avviso quando arriva quello che cerchi.</p></li>
-    <li><div class="telefono"><img loading="lazy" src="img/beta/profilo.webp?v=2" width="600" height="1298" alt="Profilo di un venditore con le valutazioni ricevute"></div><h3>Sai con chi tratti</h3><p>Feedback dopo ogni vendita e targhetta per chi ha verificato il numero.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/cerca-giorno.webp" width="600" height="1298" alt="Ricerca di biciclette con la scelta della zona"><img class="ln" loading="lazy" src="img/skin/cerca-notte.webp" width="600" height="1298" alt="Ricerca di biciclette con la scelta della zona"></div><h3>Cerca vicino a te</h3><p>Cerca quello che ti serve e scegli la zona, dal Mendrisiotto alla Valposchiavo.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/vendi-giorno.webp" width="600" height="1298" alt="Creazione di un annuncio con le 4 regole del Mercatino"><img class="ln" loading="lazy" src="img/skin/vendi-notte.webp" width="600" height="1298" alt="Creazione di un annuncio con le 4 regole del Mercatino"></div><h3>Pubblica in pochi passi</h3><p>Foto, luogo, prezzo e descrizione: l'app ti guida e controlla che non manchi niente.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/chat-giorno.webp" width="600" height="1298" alt="Chat con un'offerta e una controproposta"><img class="ln" loading="lazy" src="img/skin/chat-notte.webp" width="600" height="1298" alt="Chat con un'offerta e una controproposta"></div><h3>Tratta in chat</h3><p>Scrivi al venditore, fai un'offerta o una controproposta, senza dare il tuo numero.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/coda-giorno.webp" width="600" height="1298" alt="Oggetto riservato con due persone in coda"><img class="ln" loading="lazy" src="img/skin/coda-notte.webp" width="600" height="1298" alt="Oggetto riservato con due persone in coda"></div><h3>Riservato? In coda</h3><p>Se l'oggetto è riservato, entri in coda: se il primo non lo ritira, può toccare a te.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/preferiti-giorno.webp" width="600" height="1298" alt="Categorie preferite con gli avvisi e annunci salvati"><img class="ln" loading="lazy" src="img/skin/preferiti-notte.webp" width="600" height="1298" alt="Categorie preferite con gli avvisi e annunci salvati"></div><h3>Fatti avvisare</h3><p>Scegli cosa ti interessa e ricevi un avviso quando arriva quello che cerchi.</p></li>
+    <li><div class="telefono"><img class="ld" loading="lazy" src="img/skin/profilo-giorno.webp" width="600" height="1298" alt="Profilo di un venditore con le valutazioni ricevute"><img class="ln" loading="lazy" src="img/skin/profilo-notte.webp" width="600" height="1298" alt="Profilo di un venditore con le valutazioni ricevute"></div><h3>Sai con chi tratti</h3><p>Feedback dopo ogni vendita e targhetta per chi ha verificato il numero.</p></li>
   </ul>
 </section>
 
 <section class="blocco">
-  <div class="largo intro">
+  <div class="largo intro r">
     <h2>Più sicurezza, come nel gruppo</h2>
     <div>
       <p>In chat un avviso ti segnala i messaggi sospetti, come i link esterni e le richieste di pagamento anticipato. Puoi segnalare un annuncio o bloccare una persona in un attimo.</p>
@@ -72,11 +74,11 @@
   </div>
 </section>
 
-<section class="blocco" style="padding-top:0">
+<section class="blocco">
   <div class="largo">
     <h2>Gratis per tutti, Premium per chi vende di più</h2>
     <div class="piani">
-      <div class="piano">
+      <div class="piano piatto">
         <h3>Gratis</h3>
         <p class="prezzo">0.– CHF</p>
         <ul>
@@ -86,7 +88,7 @@
           <li>«Pubblica nel Mercatino»</li>
         </ul>
       </div>
-      <div class="piano premium">
+      <div class="piano r">
         <h3>Premium</h3>
         <p class="prezzo">9.– CHF all'anno</p>
         <ul>
@@ -102,10 +104,10 @@
 </section>
 
 <div class="finale">
-  <div class="largo">
+  <div class="largo r">
     <h2>Nasce dal gruppo Facebook</h2>
     <p>Stesse regole e stessa moderazione. Con «Pubblica nel Mercatino» il tuo annuncio è pronto da incollare anche nel gruppo.</p>
-    <a class="bottone" href="https://www.facebook.com/groups/ilmercatinodelcantonticino" rel="noopener">Vai al gruppo</a>
+    <a class="bottone blu" href="https://www.facebook.com/groups/ilmercatinodelcantonticino" rel="noopener">Vai al gruppo</a>
   </div>
 </div>
 </main>
@@ -117,6 +119,5 @@
     <nav><a href="/">Il sito</a><a href="beta.html">Accesso in anteprima</a><a href="https://www.facebook.com/groups/ilmercatinodelcantonticino" rel="noopener">Il gruppo Facebook</a><a href="condizioni.html">Condizioni d'uso</a><a href="privacy.html">Privacy</a><a href="elimina-account.html">Eliminare l'account</a></nav>
   </div>
 </footer>
-<script src="vortice.js"></script>
 </body>
 </html>

@@ -6,11 +6,22 @@
   let scelta = null;
   try { scelta = sessionStorage.getItem('tema'); } catch (e) { /* memoria del browser spenta */ }
   const notte = () => scelta ? scelta === 'notte' : scuro.matches;
-  let levetta;
+  let levetta, tela;
+  // il vortice di puntini del logo: si ridisegna solo quando cambia il tema, poi gira da solo (stile.css)
+  const vortice = () => {
+    const c = tela.getContext('2d');
+    c.clearRect(0, 0, 1500, 1500);
+    c.fillStyle = getComputedStyle(radice).getPropertyValue('--puntini').trim() || '#C8102E';
+    for (let g = 0; g < 34; g++) for (let k = 0; k < 46; k++) {
+      const r = 46 * Math.pow(1.088, g), a = k / 46 * Math.PI * 2 + g * .1;
+      c.beginPath(); c.arc(750 + Math.cos(a) * r, 750 + Math.sin(a) * r, r * .036, 0, 7); c.fill();
+    }
+  };
   const applica = () => {
     radice.dataset.tema = notte() ? 'notte' : 'giorno';
     document.querySelector('meta[name=theme-color]').content = notte() ? '#2A1838' : '#E7EAEE';
     if (levetta) levetta.setAttribute('aria-checked', notte());
+    if (tela) vortice();
   };
   applica();
   scuro.addEventListener('change', applica);
@@ -27,6 +38,10 @@
       applica();
     });
     testa.append(levetta);
+    const dietro = document.createElement('div');
+    dietro.className = 'vortice'; dietro.setAttribute('aria-hidden', 'true');
+    tela = document.createElement('canvas'); tela.width = tela.height = 1500;
+    dietro.append(tela); testa.parentElement.prepend(dietro);
     applica();
   });
 })();

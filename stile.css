@@ -145,6 +145,10 @@ section.blocco { padding: 44px 0; }
 .piano ul { margin: 0; padding: 0; list-style: none; }
 .piano li { padding: 11px 0; border-top: 1px solid var(--filo); color: var(--tenue); }
 
+/* Business: largo, sotto gli altri due */
+.piano.business { grid-column: 1 / -1; }
+.piano.business ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 34px; }
+
 .passi { list-style: none; counter-reset: p; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
 .passi li { counter-increment: p; padding: 26px; }
 .passi li::before { content: counter(p); width: 50px; height: 50px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: bold 22px/1 Helvetica, Arial, sans-serif; background: radial-gradient(circle at 32% 26%, rgba(255,255,255,.45), transparent 55%), var(--rosso); box-shadow: var(--tasto); }
@@ -218,6 +222,7 @@ footer nav a { padding: 6px 0; }
   .scena .telefono { width: min(226px, 58%); }
   .fulmine { width: min(270px, 70%); left: 0; bottom: 0; }
   .intro, .piani, .passi { grid-template-columns: minmax(0, 1fr); }
+  .piano.business ul { grid-template-columns: minmax(0, 1fr); }
   .passi, .piani { gap: 26px; }
   .intro { padding: 28px; }
   section.blocco { padding: 32px 0; }

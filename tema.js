@@ -1,6 +1,9 @@
 // Autore e programmatore: Johnny Ferrari
 // Tema Giorno / Notte: all'inizio segue il telefono o il computer, poi vale la scelta fatta con la levetta.
 // La scelta resta solo in questa scheda del browser (sessionStorage) e non viene mandata a nessuno.
+// sempre la connessione cifrata, anche se qualcuno apre un vecchio indirizzo http
+if (location.protocol === 'http:' && location.hostname.endsWith('mercaticino.ch')) location.replace('https:' + location.href.slice(5));
+
 (() => {
   const radice = document.documentElement, scuro = matchMedia('(prefers-color-scheme: dark)');
   let scelta = null;

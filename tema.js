@@ -22,7 +22,7 @@ if (location.protocol === 'http:' && location.hostname.endsWith('mercaticino.ch'
   };
   const applica = () => {
     radice.dataset.tema = notte() ? 'notte' : 'giorno';
-    document.querySelector('meta[name=theme-color]').content = notte() ? '#2A1838' : '#E7EAEE';
+    document.querySelector('meta[name=theme-color]').content = notte() ? '#060A16' : '#E7EAEE';
     if (levetta) levetta.setAttribute('aria-checked', notte());
     if (tela) vortice();
   };

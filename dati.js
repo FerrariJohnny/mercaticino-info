@@ -2,7 +2,7 @@
 // Dati della home: gruppo, piani e uscita dell'app
 window.DATI = {
   /* true solo quando l'app si scarica davvero da Google Play */
-  play: false,
+  play: true,
   gruppo: 'https://www.facebook.com/groups/ilmercatinodelcantonticino',
   piani: [
     { k: 'free', n: 'Free', p: '0.– CHF', q: 'per sempre', v: { 'annunci in 24 ore': 5, 'annunci attivi': 20, 'foto per annuncio': 3, 'mesi online': 1, 'avvisi di ricerca': 3 }, l: ['Chat, offerte e coda per gli oggetti riservati', 'Feedback e avvisi anti-truffa', '«Pubblica nel Mercatino»'] },
